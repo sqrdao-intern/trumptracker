@@ -1,0 +1,5 @@
+{
+  "name": "TrumpTracker",
+  "description": "A data-driven dashboard tracking policies, markets, and administration metrics.",
+  "requestFramePermissions": []
+}
